@@ -238,7 +238,7 @@ export function digitizeImage(
       // convert to machine coords
       const poly: Pt[] = contourPx.map(([px, py]) => ({
         x: offX + (px + 0.5) * pxToUnits,
-        y: offi + (py + 0.5) * pxToUnits,
+        y: offY + (py + 0.5) * pxToUnits,
       }));
 
       // drop closing duplicate so RDP works on an open ring
