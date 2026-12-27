@@ -1,0 +1,10 @@
+{
+  "name": "StitchLab",
+  "short_name": "StitchLab",
+  "description": "Offline embroidery digitizer: image/text to DST and PES stitch files.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0d1015",
+  "theme_color": "#0d1015",
+  "icons": []
+}
