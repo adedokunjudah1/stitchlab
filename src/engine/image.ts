@@ -188,7 +188,7 @@ export function digitizeImage(
 ): Design {
   // Downscale
   const maxW = 160;
-  const scale0 = Math.min(1, maxX / img.width);
+  const scale0 = Math.min(1, maxW / img.width);
   const w = Math.max(1, Math.round(img.width * scale0));
   const h = Math.max(1, Math.round(img.height * scale0));
 
@@ -238,7 +238,7 @@ export function digitizeImage(
       // convert to machine coords
       const poly: Pt[] = contourPx.map(([px, py]) => ({
         x: offX + (px + 0.5) * pxToUnits,
-        y: offY + (py + 0.5) * pxToUnits,
+        y: offi + (py + 0.5) * pxToUnits,
       }));
 
       // drop closing duplicate so RDP works on an open ring
